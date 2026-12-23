@@ -4,12 +4,16 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=6EE7B7&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" alt="Abdul Mutallif — Engineering Focus" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=6EE7B7&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=059669&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=10B981&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" alt="Abdul Mutallif — Engineering Focus" />
+</picture>
 
 <p align="center">
   <a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/connect-portfolio.svg" width="24%" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/abdul-mutallif"><img src="./.github/assets/connect-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-  <a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/connect-email.svg" width="24%" alt="Email" /></a>
+  <a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/connect-mail.svg" width="24%" alt="Email" /></a>
   <a href="https://instagram.com/abdul_mutallif_"><img src="./.github/assets/connect-instagram.svg" width="24%" alt="Instagram" /></a>
 </p>
 
@@ -30,14 +34,11 @@
 
 <img src="./.github/assets/hdr-builds.svg" alt="02 · Flagship Builds" width="100%" />
 
-<p align="center">
-  <a href="https://github.com/Abdul-Mutallif/SnapSort"><img src="./.github/assets/card-snapsort.svg" width="49%" alt="SnapSort — 100% Offline Liquid Glass Android Cleaner" /></a>
-  <a href="https://github.com/Abdul-Mutallif/RealTime-Weather"><img src="./.github/assets/card-weather.svg" width="49%" alt="RealTime Weather — Monochrome Live Forecast App" /></a>
-</p>
+<a href="https://github.com/Abdul-Mutallif/SnapSort"><img src="./.github/assets/card-snapsort-hero.svg" width="100%" alt="SnapSort — 100% Offline Liquid Glass Android Cleaner" /></a>
 
 <p align="center">
-  <a href="https://github.com/Abdul-Mutallif/whatsApp"><img src="./.github/assets/card-books.svg" width="49%" alt="Books & Databases — Zero-Dependency Encrypted Reader" /></a>
-  <a href="https://github.com/Abdul-Mutallif/myPortfolio"><img src="./.github/assets/card-portfolio.svg" width="49%" alt="MyPortfolio CMS — PHP/MySQL Terminal Portfolio" /></a>
+  <a href="https://github.com/Abdul-Mutallif/RealTime-Weather"><img src="./.github/assets/card-weather.svg" width="49%" alt="RealTime Weather — Monochrome Live Forecast App" /></a>
+  <a href="https://github.com/Abdul-Mutallif/Personal-Portfolio"><img src="./.github/assets/card-personal-portfolio.svg" width="49%" alt="Personal Portfolio — Interactive Terminal & Portfolio" /></a>
 </p>
 
 <p align="center">
@@ -70,12 +71,12 @@
 
 <p align="center">
   <img width="49%" src="https://streak-stats.demolab.com?user=Abdul-Mutallif&background=0B101C&border=1E293B&stroke=1E293B&ring=22C57E&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=6EE7B7&sideLabels=94A3B8&dates=64748B&border_radius=16" alt="Abdul Mutallif GitHub Streak" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdul-Mutallif&layout=donut&langs_count=5&hide=html&card_width=495&bg_color=0B101C&title_color=6EE7B7&text_color=CBD5E1&border_color=1E293B&border_radius=16" alt="Most Used Languages" />
+  <img width="49%" src="./.github/assets/live-overview.svg" alt="GitHub Activity Overview" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Abdul-Mutallif&theme=github_dark&utcOffset=5.5" alt="Productive Time (IST)" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdul-Mutallif&theme=github_dark" alt="GitHub Summary Stats" />
+  <img width="49%" src="./.github/assets/live-languages.svg" alt="Most Used Languages" />
+  <img width="49%" src="./.github/assets/live-hourly.svg" alt="Commit Rhythm (IST)" />
 </p>
 
 <p align="center">
@@ -83,19 +84,14 @@
   <a href="https://github.com/Abdul-Mutallif/RealTime-Weather"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdul-Mutallif&repo=RealTime-Weather&bg_color=0B101C&title_color=6EE7B7&icon_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=16" alt="RealTime Weather Repository Pin" /></a>
 </p>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abdul-Mutallif&theme=github_dark" alt="Yearly Contribution Graph" />
+<img width="100%" src="./.github/assets/live-activity.svg" alt="12-Month Contribution Velocity" />
 
 <br/>
 
 <img src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
 
-<p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FAbdul-Mutallif&label=Profile%20Views&labelColor=%230B101C&countColor=%23131B2E&style=flat" alt="Profile Views" />
-  <a href="https://github.com/Abdul-Mutallif?tab=followers"><img src="https://img.shields.io/github/followers/Abdul-Mutallif?label=Followers&style=flat&color=131B2E&labelColor=0B101C&logo=github&logoColor=6EE7B7" alt="GitHub Followers" /></a>
-</p>
+<br/><br/>
 
-<br/>
-
-<a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/footer-banner.svg" alt="Abdul Mutallif — abdul.mutallif.786@gmail.com" width="100%" /></a>
+<a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/footer-card.svg" alt="Abdul Mutallif — abdul.mutallif.786@gmail.com" width="100%" /></a>
 
 </div>

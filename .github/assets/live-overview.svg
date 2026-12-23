@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195">
+  <defs>
+    <linearGradient id="ovBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#080C15"/>
+    </linearGradient>
+    <radialGradient id="ovAura" cx="85%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ovRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#ovBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#ovAura)"/>
+
+  <text x="24" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#6EE7B7">GitHub Overview</text>
+  <rect x="406" y="17" width="66" height="22" rx="11" fill="#22C57E" fill-opacity="0.15" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="439" y="31.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#6EE7B7">LIVE SVG</text>
+  <line x1="24" y1="47" x2="322" y2="47" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+  <circle cx="28" cy="62" r="4" fill="#22C57E"/><text x="42" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Commits Indexed</text><text x="312" y="66" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">75</text>
+<circle cx="28" cy="91" r="4" fill="#38BDF8"/><text x="42" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">12-Month Activity</text><text x="312" y="95" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">47</text>
+<circle cx="28" cy="120" r="4" fill="#A78BFA"/><text x="42" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Public Repositories</text><text x="312" y="124" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">7</text>
+<circle cx="28" cy="149" r="4" fill="#F5A623"/><text x="42" y="153" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Member Since</text><text x="312" y="153" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">2022 · Followers 3</text>
+
+  <g transform="translate(410 112)">
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#1E293B" stroke-width="7"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="url(#ovRing)" stroke-width="7" stroke-linecap="round" stroke-dasharray="212 264" transform="rotate(-90)"/>
+    <text x="0" y="-3" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC">75</text>
+    <text x="0" y="15" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC">COMMITS</text>
+  </g>
+</svg>

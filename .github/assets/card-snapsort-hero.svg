@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228">
+  <defs>
+    <linearGradient id="ssBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1726"/>
+      <stop offset="55%" stop-color="#080C15"/>
+      <stop offset="100%" stop-color="#0D1522"/>
+    </linearGradient>
+    <radialGradient id="ssAura" cx="12%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ssAuraR" cx="92%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ssRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="1198.4" height="226.4" rx="24" fill="url(#ssBg)"/>
+  <rect x="0.8" y="0.8" width="1198.4" height="226.4" rx="24" fill="url(#ssAura)"/>
+  <rect x="0.8" y="0.8" width="1198.4" height="226.4" rx="24" fill="url(#ssAuraR)"/>
+  <rect x="0.8" y="0.8" width="1198.4" height="226.4" rx="24" fill="none" stroke="url(#ssRim)" stroke-width="1.5"/>
+
+  <!-- Left Phone Swipe Deck Artwork -->
+  <rect x="34" y="26" width="128" height="176" rx="22" fill="#0C1322" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.3"/>
+  <rect x="74" y="34" width="48" height="5" rx="2.5" fill="#334155"/>
+  <g transform="rotate(-9 88 114)">
+    <rect x="49" y="56" width="72" height="96" rx="12" fill="#22C57E" fill-opacity="0.92"/>
+    <path d="M70 104 L81 115 L101 93" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(6 104 112)">
+    <rect x="67" y="52" width="74" height="100" rx="12" fill="#F8FAFC"/>
+    <rect x="74" y="59" width="60" height="64" rx="6" fill="#172033"/>
+    <circle cx="91" cy="76" r="6.5" fill="#FF4D5E"/>
+    <path d="M74 123 L94 100 L106 112 L117 101 L134 123 Z" fill="#273654"/>
+    <rect x="82" y="132" width="44" height="8" rx="4" fill="#FF4D5E"/>
+  </g>
+  <circle cx="78" cy="178" r="10" fill="#22C57E" fill-opacity="0.22" stroke="#22C57E" stroke-width="1.3"/>
+  <circle cx="118" cy="178" r="10" fill="#FF4D5E" fill-opacity="0.22" stroke="#FF4D5E" stroke-width="1.3"/>
+
+  <!-- Center Info -->
+  <rect x="196" y="30" width="228" height="26" rx="13" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.50" stroke-width="1"/>
+  <text x="310" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#6EE7B7" letter-spacing="0.9">FLAGSHIP ANDROID · PURE JAVA</text>
+
+  <text x="196" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">SnapSort</text>
+  <text x="196" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#CBD5E1">100% offline Liquid Glass media &amp; document cleaner for Android 8.0–16+.</text>
+  <text x="196" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">Built with 120Hz SpringAnimation physics, Laplacian blur detection, and 64-bit dHash duplicate grouping.</text>
+
+  <!-- Bottom Spec Pills -->
+  <rect x="196" y="168" width="122" height="30" rx="15" fill="#07090E" fill-opacity="0.72" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="257" y="187.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6EE7B7">~254 KB APK</text>
+
+  <rect x="330" y="168" width="134" height="30" rx="15" fill="#07090E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="397" y="187.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E0F2FE">0 Bytes Network</text>
+
+  <rect x="476" y="168" width="142" height="30" rx="15" fill="#07090E" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="547" y="187.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">120Hz Spring UI</text>
+
+  <rect x="630" y="168" width="150" height="30" rx="15" fill="#07090E" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="705" y="187.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Photos · Videos · Docs</text>
+
+  <!-- Right CTA -->
+  <rect x="1008" y="30" width="158" height="34" rx="17" fill="#22C57E" fill-opacity="0.18" stroke="#22C57E" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1087" y="51.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#D1FAE5">Explore SnapSort ↗</text>
+</svg>
