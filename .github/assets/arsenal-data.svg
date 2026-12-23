@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101C"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="tsRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="modBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.095"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    </linearGradient>
+    <radialGradient id="tsAura1" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tsAura2" cx="82%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="344" rx="26" fill="url(#tsBg)" stroke="url(#tsRim)" stroke-width="1.4"/>
+  <rect x="0" y="0" width="1200" height="344" rx="26" fill="url(#tsAura1)"/>
+  <rect x="0" y="0" width="1200" height="344" rx="26" fill="url(#tsAura2)"/>
+
+  <text x="600" y="36" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#8C99B2" letter-spacing="2.2">CAREER FOCUS: DATA ANALYTICS · SIDE HOBBY: PRIVACY-FIRST SOFTWARE</text>
+
+  <!-- MODULE 1: DATA ANALYTICS & DATABASES (Top Left) -->
+  <g transform="translate(32 54)">
+    <rect x="0" y="0" width="558" height="128" rx="20" fill="url(#modBg)" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="26" cy="27" r="6" fill="#22C57E"/>
+    <text x="42" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F8FAFC">Data Analytics &amp; Databases</text>
+    <text x="536" y="31" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7" letter-spacing="0.8">PRIMARY TRACK</text>
+    <line x1="20" y1="45" x2="538" y2="45" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <rect x="20" y="57" width="84" height="28" rx="14" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="62" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#D1FAE5">SQL</text>
+
+    <rect x="114" y="57" width="96" height="28" rx="14" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="162" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#D1FAE5">Python</text>
+
+    <rect x="220" y="57" width="92" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="266" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">MySQL</text>
+
+    <rect x="322" y="57" width="114" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="379" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">PostgreSQL</text>
+
+    <rect x="20" y="92" width="120" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="80" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Data Cleaning</text>
+
+    <rect x="150" y="92" width="136" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="218" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Exploratory EDA</text>
+
+    <rect x="296" y="92" width="102" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="347" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Jupyter</text>
+
+    <rect x="408" y="92" width="108" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="462" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">MongoDB</text>
+  </g>
+
+  <!-- MODULE 2: ANALYTICAL FOUNDATIONS & ML (Top Right) -->
+  <g transform="translate(610 54)">
+    <rect x="0" y="0" width="558" height="128" rx="20" fill="url(#modBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="26" cy="27" r="6" fill="#38BDF8"/>
+    <text x="42" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F8FAFC">Problem Solving, ML &amp; CS Core</text>
+    <text x="536" y="31" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">ANALYTICAL BASE</text>
+    <line x1="20" y1="45" x2="538" y2="45" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <rect x="20" y="57" width="118" height="28" rx="14" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="79" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E0F2FE">scikit-learn</text>
+
+    <rect x="148" y="57" width="116" height="28" rx="14" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="206" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E0F2FE">TensorFlow</text>
+
+    <rect x="274" y="57" width="116" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="332" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">DSA &amp; OOP</text>
+
+    <rect x="400" y="57" width="96" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="448" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">C / C++</text>
+
+    <rect x="20" y="92" width="130" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="85" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Query Tuning</text>
+
+    <rect x="160" y="92" width="138" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="229" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Data Modeling</text>
+
+    <rect x="308" y="92" width="114" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="365" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Git &amp; GitHub</text>
+
+    <rect x="432" y="92" width="84" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="474" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Linux</text>
+  </g>
+
+  <!-- MODULE 3: PRIVACY APPS (SIDE HOBBY) (Bottom Left) -->
+  <g transform="translate(32 196)">
+    <rect x="0" y="0" width="558" height="128" rx="20" fill="url(#modBg)" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.2"/>
+    <circle cx="26" cy="27" r="6" fill="#A78BFA"/>
+    <text x="42" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F8FAFC">Personal Privacy Apps</text>
+    <text x="536" y="31" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#C4B5FD" letter-spacing="0.8">SIDE CRAFT</text>
+    <line x1="20" y1="45" x2="538" y2="45" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <rect x="20" y="57" width="84" height="28" rx="14" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="62" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#EDE9FE">Java</text>
+
+    <rect x="114" y="57" width="126" height="28" rx="14" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="177" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#EDE9FE">Android SDK</text>
+
+    <rect x="250" y="57" width="108" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="304" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">AndroidX</text>
+
+    <rect x="368" y="57" width="118" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="427" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">PySide6 / Qt</text>
+
+    <rect x="20" y="92" width="128" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="84" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Offline-First</text>
+
+    <rect x="158" y="92" width="144" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="230" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Zero Telemetry</text>
+
+    <rect x="312" y="92" width="112" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="368" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Gradle · R8</text>
+  </g>
+
+  <!-- MODULE 4: WEB TINKERING & WORKFLOWS (Bottom Right) -->
+  <g transform="translate(610 196)">
+    <rect x="0" y="0" width="558" height="128" rx="20" fill="url(#modBg)" stroke="#F5A623" stroke-opacity="0.42" stroke-width="1.2"/>
+    <circle cx="26" cy="27" r="6" fill="#F5A623"/>
+    <text x="42" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F8FAFC">Web Tinkering &amp; Automation</text>
+    <text x="536" y="31" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FCD34D" letter-spacing="0.8">FOR FUN</text>
+    <line x1="20" y1="45" x2="538" y2="45" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <rect x="20" y="57" width="98" height="28" rx="14" fill="#F5A623" fill-opacity="0.16" stroke="#F5A623" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="69" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FEF3C7">React 19</text>
+
+    <rect x="128" y="57" width="112" height="28" rx="14" fill="#F5A623" fill-opacity="0.16" stroke="#F5A623" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="184" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FEF3C7">JavaScript</text>
+
+    <rect x="250" y="57" width="122" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="311" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Tailwind CSS</text>
+
+    <rect x="382" y="57" width="118" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="441" y="75.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">HTML5 / CSS3</text>
+
+    <rect x="20" y="92" width="134" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="87" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">GitHub Actions</text>
+
+    <rect x="164" y="92" width="88" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="208" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Vite 8</text>
+
+    <rect x="262" y="92" width="90" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="307" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Docker</text>
+
+    <rect x="362" y="92" width="102" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="413" y="110.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">VS Code</text>
+  </g>
+</svg>

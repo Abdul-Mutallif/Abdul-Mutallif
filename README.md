@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/hero-banner.svg" alt="Abdul Mutallif — Android Systems & Full-Stack Software Engineer" width="100%" /></a>
+<a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/hero-analyst.svg" alt="Abdul Mutallif — Aspiring Data Analyst & Privacy-First Open-Source Builder" width="100%" /></a>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=6EE7B7&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=059669&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=10B981&center=true&vCenter=true&width=640&height=38&lines=Android+Systems+%26+Full-Stack+Engineer;Offline-First+Java+%C2%B7+React+19+%C2%B7+Next.js+15;B.Tech+CSE+%C2%B7+AIR+84+Coding+Ninjas" alt="Abdul Mutallif — Engineering Focus" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=6EE7B7&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=059669&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=10B981&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" alt="Abdul Mutallif — Data Analyst Focus" />
 </picture>
 
 <p align="center">
@@ -26,15 +26,15 @@
 
 <br/>
 
-<img src="./.github/assets/hdr-focus.svg" alt="01 · Engineering Focus" width="100%" />
+<img src="./.github/assets/hdr-philosophy.svg" alt="01 · Career Goal & Philosophy" width="100%" />
 
-<img src="./.github/assets/engineering-focus.svg" alt="Engineering Focus — Offline-First Android, Interactive Frontend, Desktop & Data, CS Foundations" width="100%" />
+<img src="./.github/assets/focus-philosophy.svg" alt="Data Analytics Career Track, Projects In Progress, Privacy Over Trackers, Part-Time Craft" width="100%" />
 
 <br/><br/>
 
-<img src="./.github/assets/hdr-builds.svg" alt="02 · Flagship Builds" width="100%" />
+<img src="./.github/assets/hdr-sidebuilds.svg" alt="02 · Open-Source & Side Builds" width="100%" />
 
-<a href="https://github.com/Abdul-Mutallif/SnapSort"><img src="./.github/assets/card-snapsort-hero.svg" width="100%" alt="SnapSort — 100% Offline Liquid Glass Android Cleaner" /></a>
+<a href="https://github.com/Abdul-Mutallif/SnapSort"><img src="./.github/assets/card-snapsort-privacy.svg" width="100%" alt="SnapSort — Personal Zero-Telemetry Open-Source Android Utility" /></a>
 
 <p align="center">
   <a href="https://github.com/Abdul-Mutallif/RealTime-Weather"><img src="./.github/assets/card-weather.svg" width="49%" alt="RealTime Weather — Monochrome Live Forecast App" /></a>
@@ -55,15 +55,15 @@
 
 <br/>
 
-<img src="./.github/assets/hdr-arsenal.svg" alt="03 · Technical Arsenal" width="100%" />
+<img src="./.github/assets/hdr-arsenal.svg" alt="03 · Analytics & Technical Arsenal" width="100%" />
 
-<img src="./.github/assets/tech-stack.svg" alt="Technical Arsenal — Systems, Frontend, Backend, Tooling" width="100%" />
+<img src="./.github/assets/arsenal-data.svg" alt="Data Analytics, Databases, Analytical Base, Personal Privacy Apps, Web Tinkering" width="100%" />
 
 <br/><br/>
 
 <img src="./.github/assets/hdr-milestones.svg" alt="04 · Verified Milestones" width="100%" />
 
-<img src="./.github/assets/credentials-strip.svg" alt="Verified Milestones — AIR 84, Internshala x NSDC, IBM x AICTE, Zero-Telemetry Craft" width="100%" />
+<img src="./.github/assets/milestones-analyst.svg" alt="Verified Milestones — AIR 84, Internshala x NSDC, IBM x AICTE, Zero Trackers" width="100%" />
 
 <br/><br/>
 
@@ -87,6 +87,6 @@
 
 <br/><br/>
 
-<a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/footer-card.svg" alt="Abdul Mutallif — abdul.mutallif.786@gmail.com" width="100%" /></a>
+<a href="mailto:abdul.mutallif.786@gmail.com"><img src="./.github/assets/footer-analyst.svg" alt="Abdul Mutallif — Aspiring Data Analyst" width="100%" /></a>
 
 </div>

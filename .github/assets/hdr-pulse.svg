@@ -17,5 +17,5 @@
   <rect x="757" y="26.2" width="407" height="1.6" rx="0.8" fill="url(#hr)"/>
   <rect x="461" y="9" width="278" height="36" rx="18" fill="url(#pillBg)" stroke="#22C57E" stroke-opacity="0.55" stroke-width="1.2"/>
   <circle cx="483" cy="27" r="4" fill="#22C57E"/>
-  <text x="497" y="31.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#7DD3FC" letter-spacing="1.6">05 · GITHUB PULSE &amp; ACTIVITY</text>
+  <text x="497" y="31.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#7DD3FC" letter-spacing="1.5">05 · GITHUB PULSE &amp; ACTIVITY</text>
 </svg>

@@ -17,5 +17,5 @@
   <rect x="747" y="26.2" width="417" height="1.6" rx="0.8" fill="url(#hr)"/>
   <rect x="471" y="9" width="258" height="36" rx="18" fill="url(#pillBg)" stroke="#F5A623" stroke-opacity="0.55" stroke-width="1.2"/>
   <circle cx="493" cy="27" r="4" fill="#F5A623"/>
-  <text x="507" y="31.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FCD34D" letter-spacing="1.6">04 · VERIFIED MILESTONES</text>
+  <text x="507" y="31.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FCD34D" letter-spacing="1.5">04 · VERIFIED MILESTONES</text>
 </svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212">
+  <defs>
+    <linearGradient id="crBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111C"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="crCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="crRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="212" rx="26" fill="url(#crBg)" stroke="url(#crRim)" stroke-width="1.4"/>
+  <text x="600" y="36" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#8C99B2" letter-spacing="2.2">COMPETITIONS · CERTIFICATIONS · PRIVACY ETHOS</text>
+
+  <g transform="translate(32 56)">
+    <rect x="0" y="0" width="272" height="128" rx="20" fill="url(#crCard)" stroke="#22C57E" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="22" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" fill="#4ADE80">AIR 84</text>
+    <text x="22" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F5F7FC">Ninja Slayground 2.0</text>
+    <text x="22" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#A8B2C6">Coding Ninjas 21-Day Challenge</text>
+  </g>
+
+  <g transform="translate(320 56)">
+    <rect x="0" y="0" width="272" height="128" rx="20" fill="url(#crCard)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="22" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" fill="#7DD3FC">100% · A</text>
+    <text x="22" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F5F7FC">Web Dev with AI</text>
+    <text x="22" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#A8B2C6">Top Performer · Internshala &amp; NSDC</text>
+  </g>
+
+  <g transform="translate(608 56)">
+    <rect x="0" y="0" width="272" height="128" rx="20" fill="url(#crCard)" stroke="#A78BFA" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="22" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#DDD6FE">IBM × AICTE</text>
+    <text x="22" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F5F7FC">SkillsBuild Certified</text>
+    <text x="22" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#A8B2C6">AICTE Internship &amp; IBM Badge</text>
+  </g>
+
+  <g transform="translate(896 56)">
+    <rect x="0" y="0" width="272" height="128" rx="20" fill="url(#crCard)" stroke="#F5A623" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="22" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#FCD34D">0 Trackers</text>
+    <text x="22" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F5F7FC">Open-Source Privacy Apps</text>
+    <text x="22" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#A8B2C6">Safe downloads with zero data harvest</text>
+  </g>
+</svg>
