@@ -293,12 +293,18 @@ def render_streak(out_dir: str, m: dict) -> None:
       <stop offset="0%" stop-color="#22C57E" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="stRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#22C57E" stop-opacity="0.36"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
     <linearGradient id="stRing" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#22C57E"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
   </defs>
-  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stBg)" stroke="url(#stRim)" stroke-width="1.35"/>
   <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stAura)"/>
 
   <!-- Dividers -->
@@ -312,9 +318,13 @@ def render_streak(out_dir: str, m: dict) -> None:
 
   <!-- Center: Current Streak Ring -->
   <circle cx="247.5" cy="76" r="40" fill="none" stroke="#1E293B" stroke-width="5.5"/>
-  <circle cx="247.5" cy="76" r="40" fill="none" stroke="url(#stRing)" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="212 252" transform="rotate(-68 247.5 76)"/>
+  <circle cx="247.5" cy="76" r="40" fill="none" stroke="url(#stRing)" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="212 252" stroke-dashoffset="0" transform="rotate(-68 247.5 76)">
+    <animate attributeName="stroke-dashoffset" from="212" to="0" begin="0s" dur="1.1s" fill="freeze"/>
+  </circle>
   <circle cx="247.5" cy="36" r="10.5" fill="#0B101C"/>
-  <path d="M247.5 27.5 C250.5 31.2 252.5 34.2 252.5 37 C252.5 40 250.2 42 247.5 42 C244.8 42 242.5 40 242.5 37 C242.5 35.2 243.5 33.4 244.8 32 C245.1 33.8 246.1 34.6 246.8 34.6 C246.4 32 246.9 29.8 247.5 27.5 Z" fill="#38BDF8"/>
+  <path d="M247.5 27.5 C250.5 31.2 252.5 34.2 252.5 37 C252.5 40 250.2 42 247.5 42 C244.8 42 242.5 40 242.5 37 C242.5 35.2 243.5 33.4 244.8 32 C245.1 33.8 246.1 34.6 246.8 34.6 C246.4 32 246.9 29.8 247.5 27.5 Z" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.7;1" dur="2.6s" repeatCount="indefinite"/>
+  </path>
   <text x="247.5" y="86" text-anchor="middle" font-family="{SANS}" font-size="28" font-weight="800" fill="#F8FAFC">{s["current"]}</text>
   <text x="247.5" y="141" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="800" fill="#6EE7B7">Current Streak</text>
   <text x="247.5" y="162" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="500" fill="#64748B">{escape(s["curr_range"])}</text>
@@ -353,12 +363,18 @@ def render_overview(out_dir: str, m: dict) -> None:
       <stop offset="0%" stop-color="#22C57E" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="ovRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#22C57E" stop-opacity="0.36"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
     <linearGradient id="ovRing" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#22C57E"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
   </defs>
-  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#ovBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#ovBg)" stroke="url(#ovRim)" stroke-width="1.35"/>
   <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#ovAura)"/>
 
   <text x="24" y="34" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">GitHub Overview</text>
@@ -370,7 +386,9 @@ def render_overview(out_dir: str, m: dict) -> None:
 
   <g transform="translate(410 112)">
     <circle cx="0" cy="0" r="42" fill="none" stroke="#1E293B" stroke-width="7"/>
-    <circle cx="0" cy="0" r="42" fill="none" stroke="url(#ovRing)" stroke-width="7" stroke-linecap="round" stroke-dasharray="212 264" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="url(#ovRing)" stroke-width="7" stroke-linecap="round" stroke-dasharray="212 264" stroke-dashoffset="0" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="212" to="0" begin="0s" dur="1.15s" fill="freeze"/>
+    </circle>
     <text x="0" y="-3" text-anchor="middle" font-family="{SANS}" font-size="23" font-weight="800" fill="#F8FAFC">{m["year_contribs"]}</text>
     <text x="0" y="15" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="700" fill="#7DD3FC">1Y PULSE</text>
   </g>
@@ -411,11 +429,17 @@ def render_languages(out_dir: str, m: dict) -> None:
       <stop offset="0%" stop-color="#0E1525"/>
       <stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
+    <linearGradient id="lgRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0.26"/>
+    </linearGradient>
     <clipPath id="barClip">
       <rect x="24" y="58" width="447" height="10" rx="5"/>
     </clipPath>
   </defs>
-  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#lgBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#lgBg)" stroke="url(#lgRim)" stroke-width="1.35"/>
   <text x="24" y="34" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">Most Used Languages</text>
   <rect x="374" y="17" width="97" height="22" rx="11" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
   <text x="422.5" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#7DD3FC">CODE RATIO</text>
@@ -459,12 +483,18 @@ def render_hourly(out_dir: str, m: dict) -> None:
       <stop offset="0%" stop-color="#0E1525"/>
       <stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
+    <linearGradient id="hrRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#A78BFA" stop-opacity="0.36"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0.28"/>
+    </linearGradient>
     <linearGradient id="barPeak" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#6EE7B7"/>
       <stop offset="100%" stop-color="#22C57E"/>
     </linearGradient>
   </defs>
-  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#hrBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#hrBg)" stroke="url(#hrRim)" stroke-width="1.35"/>
   <text x="24" y="34" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">Commit Rhythm (IST)</text>
   <rect x="348" y="17" width="123" height="22" rx="11" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
   <text x="409.5" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#DDD6FE">PEAK · {peak_hr:02d}:00 IST</text>
@@ -499,8 +529,15 @@ def render_activity(out_dir: str, m: dict) -> None:
     area_d = path_d + f" L {pts[-1][0]:.1f} {y0 + gh:.1f} L {pts[0][0]:.1f} {y0 + gh:.1f} Z"
     dots = []
     xlabels = []
-    for x, y, ym, _ in pts:
+    for x, y, ym, val in pts:
         mon = datetime.strptime(ym, "%Y-%m").strftime("%b '%y")
+        if val == max_v and val > 0:
+            dots.append(
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6.5" fill="#22C57E" fill-opacity="0.24">'
+                f'<animate attributeName="r" values="4.5;8;4.5" dur="2.5s" repeatCount="indefinite"/>'
+                f'<animate attributeName="fill-opacity" values="0.35;0.08;0.35" dur="2.5s" repeatCount="indefinite"/>'
+                f'</circle>'
+            )
         dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#0B101C" stroke="#6EE7B7" stroke-width="2"/>')
         xlabels.append(
             f'<text x="{x:.1f}" y="198" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="600" fill="#64748B">{escape(mon)}</text>'
@@ -512,6 +549,12 @@ def render_activity(out_dir: str, m: dict) -> None:
       <stop offset="0%" stop-color="#0E1525"/>
       <stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
+    <linearGradient id="acRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="30%" stop-color="#22C57E" stop-opacity="0.36"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.32"/>
+    </linearGradient>
     <linearGradient id="acFill" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#22C57E" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
@@ -522,7 +565,7 @@ def render_activity(out_dir: str, m: dict) -> None:
       <stop offset="100%" stop-color="#6EE7B7"/>
     </linearGradient>
   </defs>
-  <rect x="0.8" y="0.8" width="1198.4" height="218.4" rx="20" fill="url(#acBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="1198.4" height="218.4" rx="20" fill="url(#acBg)" stroke="url(#acRim)" stroke-width="1.35"/>
   <text x="36" y="36" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">12-Month Contribution Velocity</text>
   <rect x="942" y="18" width="226" height="26" rx="13" fill="#22C57E" fill-opacity="0.14" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
   <text x="1055" y="35" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="#B7F4D8">{total_v} CONTRIBUTIONS · 12M</text>
@@ -537,7 +580,9 @@ def render_activity(out_dir: str, m: dict) -> None:
   <text x="44" y="178" text-anchor="end" font-family="{MONO}" font-size="10.5" fill="#64748B">0</text>
 
   <path d="{area_d}" fill="url(#acFill)"/>
-  <path d="{path_d}" fill="none" stroke="url(#acLine)" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="{path_d}" fill="none" stroke="url(#acLine)" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1600" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" from="1600" to="0" begin="0s" dur="1.25s" fill="freeze"/>
+  </path>
   {"".join(dots)}
   {"".join(xlabels)}
 </svg>"""

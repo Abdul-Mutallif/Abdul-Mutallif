@@ -5,10 +5,16 @@
       <stop offset="50%" stop-color="#07090E"/>
       <stop offset="100%" stop-color="#0D1424"/>
     </linearGradient>
-    <linearGradient id="frim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.45"/>
+    <linearGradient id="frim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="28%" stop-color="#22C57E" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="fPillRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
     </linearGradient>
     <linearGradient id="ftext" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -16,10 +22,14 @@
       <stop offset="100%" stop-color="#6EE7B7"/>
     </linearGradient>
   </defs>
-  <rect x="0.7" y="0.7" width="1198.6" height="90.6" rx="22" fill="url(#fbg)" stroke="url(#frim)" stroke-width="1.3"/>
-  <circle cx="48" cy="46" r="5" fill="#22C57E"/>
-  <text x="66" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="url(#ftext)">Abdul Mutallif · Aspiring Data Analyst</text>
-  <text x="66" y="63" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">Kanpur, India · B.Tech CSE (2022–2026) · Open-source privacy apps &amp; web tools on the side</text>
-  <rect x="868" y="27" width="296" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.1"/>
+  <rect x="0.7" y="0.7" width="1198.6" height="90.6" rx="22" fill="url(#fbg)" stroke="url(#frim)" stroke-width="1.35"/>
+  <circle cx="48" cy="46" r="8" fill="#22C57E" fill-opacity="0.20">
+    <animate attributeName="r" values="5;8.5;5" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.32;0.08;0.32" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="48" cy="46" r="4.8" fill="#22C57E"/>
+  <text x="68" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="url(#ftext)">Abdul Mutallif · Aspiring Data Analyst</text>
+  <text x="68" y="63" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">Kanpur, India · B.Tech CSE (2022–2026) · Open-source privacy apps &amp; web tools on the side</text>
+  <rect x="868" y="27" width="296" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="url(#fPillRim)" stroke-width="1.15"/>
   <text x="1016" y="50.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" fill="#7DD3FC">abdul.mutallif.786@gmail.com</text>
 </svg>

@@ -46,13 +46,6 @@
   <a href="https://github.com/Abdul-Mutallif/Project-FoodLink"><img src="./.github/assets/card-foodlink.svg" width="49%" alt="FoodLink — Surplus Food Redistribution Platform" /></a>
 </p>
 
-<p align="center">
-  <a href="https://abdul-mutallif.github.io/RealTime-Weather/"><img src="./.github/assets/demo-weather.svg" width="24%" alt="Live Demo — RealTime Weather" /></a>
-  <a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/demo-portfolio.svg" width="24%" alt="Live Demo — Personal Portfolio" /></a>
-  <a href="https://abdul-mutallif.github.io/snapcart/"><img src="./.github/assets/demo-snapcart.svg" width="24%" alt="Live Demo — Snapcart" /></a>
-  <a href="https://abdul-mutallif.github.io/Project-FoodLink/"><img src="./.github/assets/demo-foodlink.svg" width="24%" alt="Live Demo — FoodLink" /></a>
-</p>
-
 <br/>
 
 <img src="./.github/assets/hdr-arsenal.svg" alt="03 · Analytics & Technical Arsenal" width="100%" />
