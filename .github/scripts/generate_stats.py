@@ -1,17 +1,17 @@
 """Generate self-hosted Obsidian Glass telemetry SVGs for Abdul-Mutallif."""
 
+import argparse
 import json
 import os
-import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 
 USERNAME = os.environ.get("GITHUB_USER", "Abdul-Mutallif")
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-OUT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "assets"))
+DEFAULT_OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "assets"))
 
 IST = timezone(timedelta(hours=5, minutes=30))
 SANS = "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
@@ -35,45 +35,15 @@ def api_get(url: str):
         "User-Agent": "Abdul-Mutallif-Profile-Generator",
         "Accept": "application/vnd.github+json",
     }
-    if TOKEN:
+    if TOKEN and "api.github.com" in url:
         headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def fetch_graphql_summary():
-    if not TOKEN:
-        return None
-    query = """
-    query($login: String!) {
-      user(login: $login) {
-        createdAt
-        followers { totalCount }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
-          totalCount
-          nodes {
-            name
-            stargazerCount
-          }
-        }
-        contributionsCollection {
-          totalCommitContributions
-          restrictedContributionsCount
-          contributionCalendar {
-            totalContributions
-            weeks {
-              contributionDays {
-                date
-                contributionCount
-              }
-            }
-          }
-        }
-      }
-    }
-    """
-    body = json.dumps({"query": query, "variables": {"login": USERNAME}}).encode("utf-8")
+def graphql_query(query: str, variables: dict):
+    body = json.dumps({"query": query, "variables": variables}).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=body,
@@ -84,7 +54,135 @@ def fetch_graphql_summary():
         },
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8")).get("data", {}).get("user")
+        return json.loads(resp.read().decode("utf-8")).get("data", {})
+
+
+def fetch_contribution_days(created_year: int):
+    today_ist = datetime.now(IST).date()
+    day_counts: dict[str, int] = {}
+    commit_contribs_1y = 0
+    total_contribs_1y = 0
+
+    if TOKEN:
+        user_q = """
+        query($login: String!, $from: DateTime!, $to: DateTime!) {
+          user(login: $login) {
+            contributionsCollection(from: $from, to: $to) {
+              totalCommitContributions
+              restrictedContributionsCount
+              contributionCalendar {
+                totalContributions
+                weeks {
+                  contributionDays {
+                    date
+                    contributionCount
+                  }
+                }
+              }
+            }
+          }
+        }
+        """
+        for yr in range(created_year, today_ist.year + 1):
+            d_from = f"{yr:04d}-01-01T00:00:00Z"
+            d_to = f"{yr:04d}-12-31T23:59:59Z"
+            data = graphql_query(user_q, {"login": USERNAME, "from": d_from, "to": d_to})
+            cc = (data.get("user") or {}).get("contributionsCollection") or {}
+            cal = cc.get("contributionCalendar") or {}
+            for w in cal.get("weeks", []):
+                for d in w.get("contributionDays", []):
+                    if d["date"] <= today_ist.isoformat():
+                        day_counts[d["date"]] = d["contributionCount"]
+
+        # Rolling 12 months
+        one_year_ago = (datetime.now(timezone.utc) - timedelta(days=364)).strftime("%Y-%m-%dT00:00:00Z")
+        now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        data_1y = graphql_query(user_q, {"login": USERNAME, "from": one_year_ago, "to": now_utc})
+        cc_1y = (data_1y.get("user") or {}).get("contributionsCollection") or {}
+        total_contribs_1y = (cc_1y.get("contributionCalendar") or {}).get("totalContributions", 0)
+        commit_contribs_1y = cc_1y.get("totalCommitContributions", 0) + cc_1y.get("restrictedContributionsCount", 0)
+        return day_counts, total_contribs_1y, commit_contribs_1y
+
+    # Local fallback (unauthenticated)
+    try:
+        cal_data = api_get(f"https://github-contributions-api.jogruber.de/v4/{USERNAME}")
+        for entry in cal_data.get("contributions", []):
+            ds = entry.get("date", "")
+            if ds and ds <= today_ist.isoformat():
+                day_counts[ds] = int(entry.get("count", 0))
+        cutoff = (today_ist - timedelta(days=364)).isoformat()
+        total_contribs_1y = sum(v for k, v in day_counts.items() if k >= cutoff)
+    except Exception:
+        pass
+    return day_counts, total_contribs_1y, commit_contribs_1y
+
+
+def compute_streaks(day_counts: dict[str, int], today_ist: date, created_str: str):
+    if not day_counts:
+        return {
+            "total": 0,
+            "current": 0,
+            "curr_range": "No recent streak",
+            "longest": 0,
+            "long_range": "—",
+            "since_label": created_str,
+        }
+
+    sorted_days = sorted((date.fromisoformat(k), v) for k, v in day_counts.items() if date.fromisoformat(k) <= today_ist)
+    total = sum(v for _, v in sorted_days)
+
+    # First active day for clean range subtitle
+    first_active = next((d for d, v in sorted_days if v > 0), sorted_days[0][0])
+    since_label = f"{first_active.strftime('%b %d, %Y')} – Present"
+
+    # Longest streak
+    best_len, best_start, best_end = 0, None, None
+    run_len, run_start, prev_d = 0, None, None
+    for d, v in sorted_days:
+        if v > 0:
+            if run_len == 0 or prev_d is None or (d - prev_d).days != 1:
+                run_len = 1
+                run_start = d
+            else:
+                run_len += 1
+            if run_len >= best_len:
+                best_len = run_len
+                best_start = run_start
+                best_end = d
+        else:
+            run_len = 0
+            run_start = None
+        prev_d = d
+
+    # Current streak (gracefully anchor on yesterday if today has 0 commits yet)
+    lookup = dict(sorted_days)
+    anchor = today_ist if lookup.get(today_ist, 0) > 0 else (today_ist - timedelta(days=1))
+    curr_len = 0
+    curr_start = None
+    curr_end = anchor if lookup.get(anchor, 0) > 0 else None
+    cursor = anchor
+    while lookup.get(cursor, 0) > 0:
+        curr_len += 1
+        curr_start = cursor
+        cursor -= timedelta(days=1)
+
+    def fmt_range(s: date | None, e: date | None) -> str:
+        if not s or not e:
+            return "No active streak"
+        if s == e:
+            return s.strftime("%b %d")
+        if s.year == e.year:
+            return f"{s.strftime('%b %d')} – {e.strftime('%b %d')}"
+        return f"{s.strftime('%b %d, %y')} – {e.strftime('%b %d, %y')}"
+
+    return {
+        "total": total,
+        "current": curr_len,
+        "curr_range": fmt_range(curr_start, curr_end),
+        "longest": best_len,
+        "long_range": fmt_range(best_start, best_end),
+        "since_label": since_label,
+    }
 
 
 def collect_metrics():
@@ -93,13 +191,11 @@ def collect_metrics():
     own_repos = [r for r in repos if not r.get("fork")]
 
     lang_bytes = Counter()
-    total_stars = 0
     hourly_counts = [0] * 24
-    monthly_counts = Counter()
+    monthly_commits = Counter()
     seen_shas = set()
 
     for repo in own_repos:
-        total_stars += repo.get("stargazerCount", repo.get("stargazers_count", 0))
         rname = repo["name"]
         try:
             langs = api_get(f"https://api.github.com/repos/{USERNAME}/{rname}/languages")
@@ -131,16 +227,24 @@ def collect_metrics():
                     if dt_str:
                         dt = datetime.fromisoformat(dt_str.replace("Z", "+00:00")).astimezone(IST)
                         hourly_counts[dt.hour] += 1
-                        monthly_counts[dt.strftime("%Y-%m")] += 1
+                        monthly_commits[dt.strftime("%Y-%m")] += 1
                 if len(commits) < 100:
                     break
         except Exception:
             pass
 
-    gql = fetch_graphql_summary()
-    now_ist = datetime.now(IST)
+    created_iso = user.get("created_at") or "2022-10-01T00:00:00Z"
+    created_year = int(created_iso[:4])
+    created_dt = datetime.fromisoformat(created_iso.replace("Z", "+00:00"))
+    created_label = created_dt.strftime("%b %d, %Y") + " – Present"
+
+    today_ist = datetime.now(IST).date()
+    day_counts, contribs_1y, commit_contribs_1y = fetch_contribution_days(created_year)
+    streaks = compute_streaks(day_counts, today_ist, created_label)
+
+    # 12-month series (prefer full calendar contribution counts when available)
     months = []
-    y, m = now_ist.year, now_ist.month
+    y, m = today_ist.year, today_ist.month
     for _ in range(12):
         months.append(f"{y:04d}-{m:02d}")
         m -= 1
@@ -149,50 +253,84 @@ def collect_metrics():
             y -= 1
     months.reverse()
 
-    if gql:
-        cc = gql["contributionsCollection"]
-        cal = cc["contributionCalendar"]
-        year_contribs = cal["totalContributions"]
-        gql_months = Counter()
-        for w in cal["weeks"]:
-            for d in w["contributionDays"]:
-                gql_months[d["date"][:7]] += d["contributionCount"]
-        month_series = [(ym, gql_months[ym]) for ym in months]
-        total_commits_1y = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
-        public_repos = gql["repositories"]["totalCount"]
-        followers = gql["followers"]["totalCount"]
+    if day_counts:
+        cal_months = Counter()
+        for ds, cnt in day_counts.items():
+            cal_months[ds[:7]] += cnt
+        month_series = [(ym, cal_months[ym]) for ym in months]
     else:
-        month_series = [(ym, monthly_counts[ym]) for ym in months]
-        year_contribs = sum(v for _, v in month_series)
-        total_commits_1y = len(seen_shas)
-        public_repos = user.get("public_repos", len(own_repos))
-        followers = user.get("followers", 0)
+        month_series = [(ym, monthly_commits[ym]) for ym in months]
 
-    created_year = (user.get("created_at") or "2022")[:4]
     return {
-        "public_repos": public_repos,
-        "followers": followers,
-        "total_stars": total_stars,
-        "year_contribs": year_contribs,
-        "total_commits_seen": max(len(seen_shas), total_commits_1y),
-        "created_year": created_year,
+        "public_repos": user.get("public_repos", len(own_repos)),
+        "followers": user.get("followers", 0),
+        "created_year": str(created_year),
+        "year_contribs": contribs_1y or sum(v for _, v in month_series),
+        "total_commits_display": max(len(seen_shas), commit_contribs_1y, contribs_1y),
+        "streaks": streaks,
         "lang_bytes": lang_bytes,
         "hourly_counts": hourly_counts,
         "month_series": month_series,
     }
 
 
-def write_svg(name: str, content: str) -> None:
-    os.makedirs(OUT_DIR, exist_ok=True)
+def write_svg(out_dir: str, name: str, content: str) -> None:
+    os.makedirs(out_dir, exist_ok=True)
     ET.fromstring(content.encode("utf-8"))
-    with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(out_dir, name), "w", encoding="utf-8", newline="\n") as f:
         f.write(content.strip() + "\n")
 
 
-def render_overview(m: dict) -> None:
+def render_streak(out_dir: str, m: dict) -> None:
+    s = m["streaks"]
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#080C15"/>
+    </linearGradient>
+    <radialGradient id="stAura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stBg)" stroke="#1E293B" stroke-width="1.3"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stAura)"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="30" x2="165" y2="165" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="330" y1="30" x2="330" y2="165" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="76" text-anchor="middle" font-family="{SANS}" font-size="30" font-weight="800" fill="#F8FAFC">{s["total"]}</text>
+  <text x="82.5" y="114" text-anchor="middle" font-family="{SANS}" font-size="12.5" font-weight="700" fill="#CBD5E1">Total Contributions</text>
+  <text x="82.5" y="138" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="500" fill="#64748B">{escape(s["since_label"])}</text>
+
+  <!-- Center: Current Streak Ring -->
+  <circle cx="247.5" cy="76" r="40" fill="none" stroke="#1E293B" stroke-width="5.5"/>
+  <circle cx="247.5" cy="76" r="40" fill="none" stroke="url(#stRing)" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="212 252" transform="rotate(-68 247.5 76)"/>
+  <circle cx="247.5" cy="36" r="10.5" fill="#0B101C"/>
+  <path d="M247.5 27.5 C250.5 31.2 252.5 34.2 252.5 37 C252.5 40 250.2 42 247.5 42 C244.8 42 242.5 40 242.5 37 C242.5 35.2 243.5 33.4 244.8 32 C245.1 33.8 246.1 34.6 246.8 34.6 C246.4 32 246.9 29.8 247.5 27.5 Z" fill="#38BDF8"/>
+  <text x="247.5" y="86" text-anchor="middle" font-family="{SANS}" font-size="28" font-weight="800" fill="#F8FAFC">{s["current"]}</text>
+  <text x="247.5" y="141" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="800" fill="#6EE7B7">Current Streak</text>
+  <text x="247.5" y="162" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="500" fill="#64748B">{escape(s["curr_range"])}</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="76" text-anchor="middle" font-family="{SANS}" font-size="30" font-weight="800" fill="#F8FAFC">{s["longest"]}</text>
+  <text x="412.5" y="114" text-anchor="middle" font-family="{SANS}" font-size="12.5" font-weight="700" fill="#CBD5E1">Longest Streak</text>
+  <text x="412.5" y="138" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="500" fill="#64748B">{escape(s["long_range"])}</text>
+</svg>"""
+    write_svg(out_dir, "live-streak.svg", svg)
+
+
+def render_overview(out_dir: str, m: dict) -> None:
     rows = [
-        ("Commits Indexed", str(m["total_commits_seen"]), "#22C57E"),
-        ("12-Month Activity", str(m["year_contribs"]), "#38BDF8"),
+        ("12-Month Contributions", str(m["year_contribs"]), "#22C57E"),
+        ("Lifetime Contributions", str(m["streaks"]["total"]), "#38BDF8"),
         ("Public Repositories", str(m["public_repos"]), "#A78BFA"),
         ("Member Since", f"{m['created_year']} · Followers {m['followers']}", "#F5A623"),
     ]
@@ -233,14 +371,14 @@ def render_overview(m: dict) -> None:
   <g transform="translate(410 112)">
     <circle cx="0" cy="0" r="42" fill="none" stroke="#1E293B" stroke-width="7"/>
     <circle cx="0" cy="0" r="42" fill="none" stroke="url(#ovRing)" stroke-width="7" stroke-linecap="round" stroke-dasharray="212 264" transform="rotate(-90)"/>
-    <text x="0" y="-3" text-anchor="middle" font-family="{SANS}" font-size="23" font-weight="800" fill="#F8FAFC">{m["total_commits_seen"]}</text>
-    <text x="0" y="15" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="700" fill="#7DD3FC">COMMITS</text>
+    <text x="0" y="-3" text-anchor="middle" font-family="{SANS}" font-size="23" font-weight="800" fill="#F8FAFC">{m["year_contribs"]}</text>
+    <text x="0" y="15" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="700" fill="#7DD3FC">1Y PULSE</text>
   </g>
 </svg>"""
-    write_svg("live-overview.svg", svg)
+    write_svg(out_dir, "live-overview.svg", svg)
 
 
-def render_languages(m: dict) -> None:
+def render_languages(out_dir: str, m: dict) -> None:
     items = m["lang_bytes"].most_common(6)
     total = sum(v for _, v in items) or 1
     bar_x = 24.0
@@ -287,10 +425,10 @@ def render_languages(m: dict) -> None:
 
   {chr(10).join(legends)}
 </svg>"""
-    write_svg("live-languages.svg", svg)
+    write_svg(out_dir, "live-languages.svg", svg)
 
 
-def render_hourly(m: dict) -> None:
+def render_hourly(out_dir: str, m: dict) -> None:
     counts = m["hourly_counts"]
     peak_val = max(counts) or 1
     peak_hr = counts.index(peak_val)
@@ -335,10 +473,10 @@ def render_hourly(m: dict) -> None:
   {"".join(bars)}
   {"".join(labels)}
 </svg>"""
-    write_svg("live-hourly.svg", svg)
+    write_svg(out_dir, "live-hourly.svg", svg)
 
 
-def render_activity(m: dict) -> None:
+def render_activity(out_dir: str, m: dict) -> None:
     series = m["month_series"]
     max_v = max(v for _, v in series) or 1
     total_v = sum(v for _, v in series)
@@ -351,7 +489,6 @@ def render_activity(m: dict) -> None:
         y = y0 + gh - (val / max_v) * gh
         pts.append((x, y, ym, val))
 
-    # Smooth Catmull-Rom-like cubic path
     path_d = f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"
     for i in range(len(pts) - 1):
         x1, y1 = pts[i][0], pts[i][1]
@@ -362,7 +499,7 @@ def render_activity(m: dict) -> None:
     area_d = path_d + f" L {pts[-1][0]:.1f} {y0 + gh:.1f} L {pts[0][0]:.1f} {y0 + gh:.1f} Z"
     dots = []
     xlabels = []
-    for x, y, ym, val in pts:
+    for x, y, ym, _ in pts:
         mon = datetime.strptime(ym, "%Y-%m").strftime("%b '%y")
         dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#0B101C" stroke="#6EE7B7" stroke-width="2"/>')
         xlabels.append(
@@ -387,8 +524,8 @@ def render_activity(m: dict) -> None:
   </defs>
   <rect x="0.8" y="0.8" width="1198.4" height="218.4" rx="20" fill="url(#acBg)" stroke="#1E293B" stroke-width="1.3"/>
   <text x="36" y="36" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">12-Month Contribution Velocity</text>
-  <rect x="974" y="18" width="194" height="26" rx="13" fill="#22C57E" fill-opacity="0.14" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="1071" y="35" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="#B7F4D8">{total_v} COMMITS · LAST 12M</text>
+  <rect x="942" y="18" width="226" height="26" rx="13" fill="#22C57E" fill-opacity="0.14" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1055" y="35" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="#B7F4D8">{total_v} CONTRIBUTIONS · 12M</text>
 
   <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 4">
     <line x1="56" y1="62" x2="1164" y2="62"/>
@@ -404,13 +541,24 @@ def render_activity(m: dict) -> None:
   {"".join(dots)}
   {"".join(xlabels)}
 </svg>"""
-    write_svg("live-activity.svg", svg)
+    write_svg(out_dir, "live-activity.svg", svg)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out-dir", default=DEFAULT_OUT)
+    args = parser.parse_args()
     metrics = collect_metrics()
-    render_overview(metrics)
-    render_languages(metrics)
-    render_hourly(metrics)
-    render_activity(metrics)
-    print("Generated live SVGs:", metrics["total_commits_seen"], "commits,", dict(metrics["lang_bytes"].most_common(4)))
+    render_streak(args.out_dir, metrics)
+    render_overview(args.out_dir, metrics)
+    render_languages(args.out_dir, metrics)
+    render_hourly(args.out_dir, metrics)
+    render_activity(args.out_dir, metrics)
+    print(
+        "Generated 5 live SVGs into",
+        args.out_dir,
+        "| streak:",
+        metrics["streaks"],
+        "| 1Y:",
+        metrics["year_contribs"],
+    )

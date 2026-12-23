@@ -70,21 +70,16 @@
 <img src="./.github/assets/hdr-pulse.svg" alt="05 · GitHub Pulse & Activity" width="100%" />
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Abdul-Mutallif&background=0B101C&border=1E293B&stroke=1E293B&ring=22C57E&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=6EE7B7&sideLabels=94A3B8&dates=64748B&border_radius=16" alt="Abdul Mutallif GitHub Streak" />
-  <img width="49%" src="./.github/assets/live-overview.svg" alt="GitHub Activity Overview" />
+  <img width="49%" src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/live-streak.svg" alt="Abdul Mutallif GitHub Streak" />
+  <img width="49%" src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/live-overview.svg" alt="GitHub Activity Overview" />
 </p>
 
 <p align="center">
-  <img width="49%" src="./.github/assets/live-languages.svg" alt="Most Used Languages" />
-  <img width="49%" src="./.github/assets/live-hourly.svg" alt="Commit Rhythm (IST)" />
+  <img width="49%" src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/live-languages.svg" alt="Most Used Languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/live-hourly.svg" alt="Commit Rhythm (IST)" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Abdul-Mutallif/SnapSort"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdul-Mutallif&repo=SnapSort&bg_color=0B101C&title_color=6EE7B7&icon_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=16" alt="SnapSort Repository Pin" /></a>
-  <a href="https://github.com/Abdul-Mutallif/RealTime-Weather"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdul-Mutallif&repo=RealTime-Weather&bg_color=0B101C&title_color=6EE7B7&icon_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=16" alt="RealTime Weather Repository Pin" /></a>
-</p>
-
-<img width="100%" src="./.github/assets/live-activity.svg" alt="12-Month Contribution Velocity" />
+<img width="100%" src="https://raw.githubusercontent.com/Abdul-Mutallif/Abdul-Mutallif/output/live-activity.svg" alt="12-Month Contribution Velocity" />
 
 <br/>
 
