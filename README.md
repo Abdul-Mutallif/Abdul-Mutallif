@@ -2,13 +2,7 @@
 
 <a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/hero-analyst.svg" alt="Abdul Mutallif — Aspiring Data Analyst & Privacy-First Open-Source Builder" width="100%" /></a>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=6EE7B7&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=059669&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=10B981&center=true&vCenter=true&width=680&height=38&lines=Aspiring+Data+Analyst+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Insights;Building+Data+Analytics+Projects+%C2%B7+Open+to+Analyst+Roles;Side+Craft%3A+Zero-Telemetry+Open-Source+Apps+for+Privacy" alt="Abdul Mutallif — Data Analyst Focus" />
-</picture>
+<img src="./.github/assets/ticker-analyst.svg" alt="Analytics Feed — SQL, Python, EDA & Open-Source Privacy Craft" width="100%" />
 
 <p align="center">
   <a href="https://abdul-mutallif.github.io/Personal-Portfolio/"><img src="./.github/assets/connect-portfolio.svg" width="24%" alt="Portfolio" /></a>
@@ -30,7 +24,9 @@
 
 <img src="./.github/assets/focus-philosophy.svg" alt="Data Analytics Career Track, Projects In Progress, Privacy Over Trackers, Part-Time Craft" width="100%" />
 
-<br/><br/>
+<img src="./.github/assets/analytics-lab.svg" alt="Data Analytics Lab — SQL Case Study, Python EDA, KPI Dashboard" width="100%" />
+
+<br/>
 
 <img src="./.github/assets/hdr-sidebuilds.svg" alt="02 · Open-Source & Side Builds" width="100%" />
 

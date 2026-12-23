@@ -441,8 +441,8 @@ def render_languages(out_dir: str, m: dict) -> None:
   </defs>
   <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#lgBg)" stroke="url(#lgRim)" stroke-width="1.35"/>
   <text x="24" y="34" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">Most Used Languages</text>
-  <rect x="374" y="17" width="97" height="22" rx="11" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="422.5" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#7DD3FC">CODE RATIO</text>
+  <rect x="366" y="17" width="106" height="22" rx="11" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="419.0" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#7DD3FC">CODE RATIO</text>
 
   <rect x="24" y="58" width="447" height="10" rx="5" fill="#1E293B"/>
   <g clip-path="url(#barClip)">{"".join(segs)}</g>
@@ -496,8 +496,8 @@ def render_hourly(out_dir: str, m: dict) -> None:
   </defs>
   <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#hrBg)" stroke="url(#hrRim)" stroke-width="1.35"/>
   <text x="24" y="34" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">Commit Rhythm (IST)</text>
-  <rect x="348" y="17" width="123" height="22" rx="11" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="409.5" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#DDD6FE">PEAK · {peak_hr:02d}:00 IST</text>
+  <rect x="336" y="17" width="136" height="22" rx="11" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="404.0" y="31.5" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="800" fill="#DDD6FE">PEAK · {peak_hr:02d}:00 IST</text>
 
   <line x1="24" y1="152" x2="471" y2="152" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
   {"".join(bars)}
@@ -567,8 +567,8 @@ def render_activity(out_dir: str, m: dict) -> None:
   </defs>
   <rect x="0.8" y="0.8" width="1198.4" height="218.4" rx="20" fill="url(#acBg)" stroke="url(#acRim)" stroke-width="1.35"/>
   <text x="36" y="36" font-family="{SANS}" font-size="16" font-weight="800" fill="#6EE7B7">12-Month Contribution Velocity</text>
-  <rect x="942" y="18" width="226" height="26" rx="13" fill="#22C57E" fill-opacity="0.14" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="1055" y="35" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="#B7F4D8">{total_v} CONTRIBUTIONS · 12M</text>
+  <rect x="920" y="18" width="248" height="26" rx="13" fill="#22C57E" fill-opacity="0.14" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1044" y="35" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="#B7F4D8">{total_v} CONTRIBUTIONS · 12M</text>
 
   <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 4">
     <line x1="56" y1="62" x2="1164" y2="62"/>

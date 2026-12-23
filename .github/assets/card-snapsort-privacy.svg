@@ -48,8 +48,8 @@
   <circle cx="118" cy="180" r="10" fill="#FF4D5E" fill-opacity="0.22" stroke="#FF4D5E" stroke-width="1.3"/>
 
   <!-- Center Story -->
-  <rect x="196" y="30" width="290" height="26" rx="13" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.50" stroke-width="1"/>
-  <text x="341" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#6EE7B7" letter-spacing="0.9">PERSONAL PRIVACY TOOL · OPEN SOURCE</text>
+  <rect x="196" y="30" width="336" height="26" rx="13" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.50" stroke-width="1"/>
+  <text x="364" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#6EE7B7" letter-spacing="0.85">PERSONAL PRIVACY TOOL · OPEN SOURCE</text>
 
   <text x="196" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">SnapSort</text>
   <text x="196" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#CBD5E1">Built because opaque third-party cleaners shouldn't access personal files —</text>
@@ -67,6 +67,6 @@
   <rect x="640" y="170" width="146" height="30" rx="15" fill="#07090E" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
   <text x="713" y="189.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Free Download</text>
 
-  <rect x="988" y="30" width="178" height="34" rx="17" fill="#22C57E" fill-opacity="0.18" stroke="#22C57E" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="1077" y="51.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#D1FAE5">Download / Source ↗</text>
+  <rect x="978" y="30" width="188" height="34" rx="17" fill="#22C57E" fill-opacity="0.18" stroke="#22C57E" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1072" y="51.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#D1FAE5">Download / Source ↗</text>
 </svg>
