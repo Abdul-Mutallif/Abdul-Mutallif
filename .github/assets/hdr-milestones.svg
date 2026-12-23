@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54">
+  <defs>
+    <linearGradient id="hl" gradientUnits="userSpaceOnUse" x1="36" y1="27" x2="453" y2="27">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="hr" gradientUnits="userSpaceOnUse" x1="747" y1="27" x2="1164" y2="27">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131B2E"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+  </defs>
+  <rect x="36" y="26.2" width="417" height="1.6" rx="0.8" fill="url(#hl)"/>
+  <rect x="747" y="26.2" width="417" height="1.6" rx="0.8" fill="url(#hr)"/>
+  <rect x="471" y="9" width="258" height="36" rx="18" fill="url(#pillBg)" stroke="#F5A623" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle cx="493" cy="27" r="4" fill="#F5A623"/>
+  <text x="507" y="31.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FCD34D" letter-spacing="1.6">04 · VERIFIED MILESTONES</text>
+</svg>

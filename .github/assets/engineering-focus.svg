@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 218" width="1200" height="218">
+  <defs>
+    <linearGradient id="efBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101C"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="efRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="efGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.7" y="0.7" width="1198.6" height="216.6" rx="26" fill="url(#efBg)" stroke="url(#efRim)" stroke-width="1.4"/>
+  <g transform="translate(28 20)">
+    <rect x="0" y="0" width="272" height="178" rx="22" fill="url(#efGlass)" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="44" height="44" rx="13" fill="#22C57E" fill-opacity="0.16" stroke="#22C57E" stroke-opacity="0.50" stroke-width="1.1"/>
+    <g transform="translate(13 15)"><rect x="19" y="13" width="16" height="24" rx="3.5" fill="none" stroke="#4ADE80" stroke-width="2"/><line x1="25" y1="32" x2="29" y2="32" stroke="#4ADE80" stroke-width="2" stroke-linecap="round"/><circle cx="27" cy="21" r="2.5" fill="#4ADE80"/></g>
+    <text x="74" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#6EE7B7" letter-spacing="1.1">ANDROID &amp; SYSTEMS</text>
+    <text x="74" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Offline-First Native</text>
+    <line x1="18" y1="76" x2="254" y2="76" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="18" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Pure Java + AndroidX utilities with</text>
+    <text x="18" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">120Hz spring physics, dHash deduplication,</text>
+    <text x="18" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">and sub-300 KB zero-telemetry APKs.</text>
+  </g>
+  <g transform="translate(316 20)">
+    <rect x="0" y="0" width="272" height="178" rx="22" fill="url(#efGlass)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="44" height="44" rx="13" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.50" stroke-width="1.1"/>
+    <g transform="translate(13 15)"><polygon points="27,13 38,24 27,35 16,24" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linejoin="round"/><circle cx="27" cy="24" r="3" fill="#7DD3FC"/></g>
+    <text x="74" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#7DD3FC" letter-spacing="1.1">WEB &amp; MOTION UI</text>
+    <text x="74" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Interactive Frontend</text>
+    <line x1="18" y1="76" x2="254" y2="76" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="18" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Responsive apps engineered with React 19,</text>
+    <text x="18" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Next.js 15, TypeScript, Tailwind CSS,</text>
+    <text x="18" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">Framer Motion, and GSAP animations.</text>
+  </g>
+  <g transform="translate(604 20)">
+    <rect x="0" y="0" width="272" height="178" rx="22" fill="url(#efGlass)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="44" height="44" rx="13" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.50" stroke-width="1.1"/>
+    <g transform="translate(13 15)"><rect x="15" y="15" width="24" height="17" rx="3" fill="none" stroke="#C4B5FD" stroke-width="2"/><path d="M21 35 H33 M27 32 V35" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/></g>
+    <text x="74" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DDD6FE" letter-spacing="1.1">DESKTOP &amp; TOOLS</text>
+    <text x="74" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Companions &amp; Data</text>
+    <line x1="18" y1="76" x2="254" y2="76" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="18" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Cross-platform Python / PySide6 and C#</text>
+    <text x="18" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">desktop tools, PHP / MySQL backends,</text>
+    <text x="18" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">and interactive visual learning systems.</text>
+  </g>
+  <g transform="translate(892 20)">
+    <rect x="0" y="0" width="272" height="178" rx="22" fill="url(#efGlass)" stroke="#F5A623" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="44" height="44" rx="13" fill="#F5A623" fill-opacity="0.16" stroke="#F5A623" stroke-opacity="0.50" stroke-width="1.1"/>
+    <g transform="translate(13 15)"><circle cx="27" cy="24" r="9.5" fill="none" stroke="#FCD34D" stroke-width="2"/><path d="M23 24 L26 27 L31.5 21" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="74" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FCD34D" letter-spacing="1.1">CS FOUNDATIONS</text>
+    <text x="74" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Algorithms &amp; Design</text>
+    <line x1="18" y1="76" x2="254" y2="76" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="18" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">B.Tech CSE (2022–26 · AKTU, India)</text>
+    <text x="18" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">grounded in DSA, OOP architecture,</text>
+    <text x="18" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">SQL / NoSQL modeling, and clean code.</text>
+  </g>
+</svg>
