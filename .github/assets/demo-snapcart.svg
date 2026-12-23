@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 62" width="304" height="62">
+  <defs>
+    <linearGradient id="dbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131B2E"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="drim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="302.4" height="60.4" rx="16" fill="url(#dbg)" stroke="url(#drim)" stroke-width="1.2"/>
+  <circle cx="24" cy="31" r="5" fill="#22C57E"/>
+  <text x="39" y="27.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">Snapcart</text>
+  <text x="39" y="45.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6EE7B7">GSAP Storefront</text>
+  <rect x="234" y="19" width="54" height="24" rx="12" fill="#22C57E" fill-opacity="0.18" stroke="#22C57E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="261" y="34.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#6EE7B7">LIVE ↗</text>
+</svg>

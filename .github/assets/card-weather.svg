@@ -6,13 +6,13 @@
       <stop offset="100%" stop-color="#0B111E"/>
     </linearGradient>
     <radialGradient id="caura" cx="15%" cy="15%" r="70%">
-      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="crim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.58"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.58"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#F5A623" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.34"/>
     </linearGradient>
   </defs>
   <rect x="0.8" y="0.8" width="582.4" height="262.4" rx="22" fill="url(#cbg)"/>
@@ -21,18 +21,17 @@
 
   <!-- Left Artwork -->
   
-    <rect x="22" y="22" width="104" height="142" rx="18" fill="#111622" stroke="#F5A623" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="22" y="22" width="104" height="142" rx="18" fill="#091524" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
     <circle cx="84" cy="58" r="16" fill="#F5A623" fill-opacity="0.24" stroke="#FCD34D" stroke-width="1.8"/>
-    <path d="M40 94 C40 81 51 74 62 76 C66 67 78 66 85 73 C95 73 102 81 102 91 C102 99 95 104 86 104 H51 C44 104 40 99 40 94 Z" fill="#1E293B" stroke="#94A3B8" stroke-width="1.6"/>
-    <path d="M34 134 A 40 24 0 0 1 114 134" fill="none" stroke="#F5A623" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="3 3"/>
-    <circle cx="74" cy="110" r="4.5" fill="#FCD34D"/>
+    <path d="M40 94 C40 81 51 74 62 76 C66 67 78 66 85 73 C95 73 102 81 102 91 C102 99 95 104 86 104 H51 C44 104 40 99 40 94 Z" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.6"/>
+    <path d="M34 134 A 40 24 0 0 1 114 134" fill="none" stroke="#38BDF8" stroke-opacity="0.50" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <circle cx="74" cy="110" r="4.5" fill="#7DD3FC"/>
     <text x="74" y="149" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#E2E8F0">24H · 7D LIVE</text>
 
   <!-- Right Details -->
-  <rect x="146" y="22" width="134" height="24" rx="12" fill="#F5A623" fill-opacity="0.16" stroke="#F5A623" stroke-opacity="0.48" stroke-width="1"/>
-  <text x="213.0" y="38" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FCD34D" letter-spacing="0.8">REACT · LIVE APP</text>
+  <rect x="146" y="22" width="134" height="24" rx="12" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1"/>
+  <text x="213.0" y="38" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#7DD3FC" letter-spacing="0.8">REACT · LIVE APP</text>
 
-  <!-- Top-right CTA chip -->
   <rect x="454" y="22" width="108" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
   <text x="508.0" y="38" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">View Repo ↗</text>
 
@@ -42,5 +41,5 @@
   <text x="146" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">air quality stats &amp; daylight arc tracker.</text>
 
   <line x1="22" y1="190" x2="562" y2="190" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-  <rect x="22" y="212" width="102" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#F5A623" stroke-opacity="0.40" stroke-width="1"/><text x="73.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">WeatherAPI</text>  <rect x="134" y="212" width="92" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#F5A623" stroke-opacity="0.40" stroke-width="1"/><text x="180.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Auto-Geo</text>  <rect x="236" y="212" width="112" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#F5A623" stroke-opacity="0.40" stroke-width="1"/><text x="292.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">GitHub Pages</text>
+  <rect x="22" y="212" width="102" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/><text x="73.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">WeatherAPI</text>  <rect x="134" y="212" width="92" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/><text x="180.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Auto-Geo</text>  <rect x="236" y="212" width="112" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/><text x="292.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">GitHub Pages</text>
 </svg>

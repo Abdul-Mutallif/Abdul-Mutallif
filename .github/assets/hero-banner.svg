@@ -160,12 +160,12 @@
 
       <!-- Bottom Telemetry Bar -->
       <rect x="18" y="236" width="384" height="40" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-      <circle cx="40" cy="256" r="4" fill="#22C57E"/>
-      <text x="52" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">12 Public Repos</text>
-      <text x="164" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">·</text>
-      <text x="178" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">227+ Contributions</text>
-      <text x="310" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">·</text>
-      <text x="324" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Liquid UI</text>
+      <circle cx="38" cy="256" r="4" fill="#22C57E"/>
+      <text x="50" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Android · Web</text>
+      <text x="142" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">·</text>
+      <text x="156" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">228+ Contributions</text>
+      <text x="284" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">·</text>
+      <text x="298" y="260" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Liquid UI</text>
     </g>
 
     <!-- Bottom Shimmer Accent Rule -->

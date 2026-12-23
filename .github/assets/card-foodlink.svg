@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 264" width="584" height="264">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="55%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0B111E"/>
+    </linearGradient>
+    <radialGradient id="caura" cx="15%" cy="15%" r="70%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.34"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="582.4" height="262.4" rx="22" fill="url(#cbg)"/>
+  <rect x="0.8" y="0.8" width="582.4" height="262.4" rx="22" fill="url(#caura)"/>
+  <rect x="0.8" y="0.8" width="582.4" height="262.4" rx="22" fill="none" stroke="url(#crim)" stroke-width="1.5"/>
+
+  <!-- Left Artwork -->
+  
+    <rect x="22" y="22" width="104" height="142" rx="18" fill="#180D16" stroke="#FB7185" stroke-opacity="0.40" stroke-width="1.2"/>
+    <circle cx="74" cy="76" r="26" fill="#FB7185" fill-opacity="0.16" stroke="#FDA4AF" stroke-width="1.8"/>
+    <path d="M62 76 C62 66 74 61 74 61 C74 61 86 66 86 76 C86 85 74 91 74 91 C74 91 62 85 62 76 Z" fill="#FB7185" fill-opacity="0.45" stroke="#FDA4AF" stroke-width="1.6"/>
+    <rect x="36" y="122" width="76" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.09"/>
+    <rect x="44" y="138" width="60" height="10" rx="5" fill="#FB7185" fill-opacity="0.32"/>
+
+  <!-- Right Details -->
+  <rect x="146" y="22" width="136" height="24" rx="12" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-opacity="0.48" stroke-width="1"/>
+  <text x="214.0" y="38" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FDA4AF" letter-spacing="0.8">FULL-STACK · WEB</text>
+
+  <rect x="454" y="22" width="108" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="508.0" y="38" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">View Repo ↗</text>
+
+  <text x="146" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">FoodLink</text>
+  <text x="146" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#CBD5E1">Surplus food bridge connecting donors</text>
+  <text x="146" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#CBD5E1">and receivers to reduce waste through</text>
+  <text x="146" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">responsive multi-page web workflows.</text>
+
+  <line x1="22" y1="190" x2="562" y2="190" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  <rect x="22" y="212" width="104" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#FB7185" stroke-opacity="0.40" stroke-width="1"/><text x="74.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Donor Match</text>  <rect x="136" y="212" width="108" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#FB7185" stroke-opacity="0.40" stroke-width="1"/><text x="190.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">PHP + MySQL</text>  <rect x="254" y="212" width="96" height="28" rx="14" fill="#07090E" fill-opacity="0.72" stroke="#FB7185" stroke-opacity="0.40" stroke-width="1"/><text x="302.0" y="230.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Zero Waste</text>
+</svg>
