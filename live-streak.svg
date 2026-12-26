@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#080C15"/>
+    </linearGradient>
+    <radialGradient id="stAura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#22C57E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22C57E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#22C57E" stop-opacity="0.36"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="stRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C57E"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stBg)" stroke="url(#stRim)" stroke-width="1.35"/>
+  <rect x="0.8" y="0.8" width="493.4" height="193.4" rx="16" fill="url(#stAura)"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="30" x2="165" y2="165" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="330" y1="30" x2="330" y2="165" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F8FAFC">193</text>
+  <text x="82.5" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#CBD5E1">Total Contributions</text>
+  <text x="82.5" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Oct 01, 2022 – Present</text>
+
+  <!-- Center: Current Streak Ring -->
+  <circle cx="247.5" cy="76" r="40" fill="none" stroke="#1E293B" stroke-width="5.5"/>
+  <circle cx="247.5" cy="76" r="40" fill="none" stroke="url(#stRing)" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="212 252" stroke-dashoffset="0" transform="rotate(-68 247.5 76)">
+    <animate attributeName="stroke-dashoffset" from="212" to="0" begin="0s" dur="1.1s" fill="freeze"/>
+  </circle>
+  <circle cx="247.5" cy="36" r="10.5" fill="#0B101C"/>
+  <path d="M247.5 27.5 C250.5 31.2 252.5 34.2 252.5 37 C252.5 40 250.2 42 247.5 42 C244.8 42 242.5 40 242.5 37 C242.5 35.2 243.5 33.4 244.8 32 C245.1 33.8 246.1 34.6 246.8 34.6 C246.4 32 246.9 29.8 247.5 27.5 Z" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.7;1" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+  <text x="247.5" y="86" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">0</text>
+  <text x="247.5" y="141" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#6EE7B7">Current Streak</text>
+  <text x="247.5" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">No active streak</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F8FAFC">5</text>
+  <text x="412.5" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#CBD5E1">Longest Streak</text>
+  <text x="412.5" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Feb 04 – Feb 08</text>
+</svg>
